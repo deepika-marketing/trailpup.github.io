@@ -4,6 +4,12 @@
   align-items: center;
   margin-right: auto;
 }
+.wordmark img {
+  display: block;
+  width: 145px;
+  height: 45px;
+  object-fit: contain;
+}
 
 .site-header .brand img {
   display: block;
