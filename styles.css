@@ -237,11 +237,11 @@ h1 em, h2 em {
 
 .photo-placeholder,
 .image-placeholder {
-  background-color: #d8d0bf;
+  background-color: #E9DFC9;
   background-image: linear-gradient(
     135deg,
-    rgba(38,59,50,.12),
-    rgba(189,121,88,.12)
+    rgba(55,62,46,.14),
+    rgba(201,108,61,.14)
   );
   display: flex;
   align-items: center;
@@ -421,7 +421,7 @@ h1 em, h2 em {
 .story-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: #ece7dc;
+  background: var(--cream);
 }
 
 .story-image {
@@ -451,7 +451,7 @@ h1 em, h2 em {
 /* QUOTE BAND */
 .quote-band {
   padding: 75px 20px 68px;
-  background: #d9e0d6;
+  background: #E4E8DC;
   text-align: center;
   color: var(--forest);
 }
@@ -561,7 +561,7 @@ h1 em, h2 em {
 
 /* JOURNAL */
 .journal-section {
-  background: #f0ece3;
+  background: var(--cream);
 }
 
 .journal-grid {
@@ -595,7 +595,7 @@ h1 em, h2 em {
 .newsletter {
   text-align: center;
   padding: 90px 20px;
-  background: #dce2d8;
+  background: #E4E8DC;
 }
 
 .newsletter h2 {
@@ -648,7 +648,7 @@ h1 em, h2 em {
 
 /* FOOTER */
 .site-footer {
-  background: #202f28;
+  background: var(--forest);
   color: #e9e8df;
   padding: 55px 8% 22px;
 }
@@ -958,16 +958,5 @@ h1 em, h2 em {
   .footer-top > div:first-child {
     grid-column: 1 / -1;
   }
-   .site-header .brand img,
-.footer-top > .wordmark img {
-  width: 175px;
-  height: 60px;
-}
-   /* Trailpup sunshine yellow accent */
-.hero-sticker 
-   {
-  background: var(--sunshine);
-  color: var(--forest);
-}
 }
 
