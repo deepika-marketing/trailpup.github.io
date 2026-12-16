@@ -17,6 +17,18 @@
   height: 55px;
   object-fit: contain;
 }
+.wordmark img {
+  display: block;
+  width: 160px;
+  height: 55px;
+  object-fit: contain;
+}
+.footer-brand img {
+  display: block;
+  width: 160px;
+  height: 55px;
+  object-fit: contain;
+}
 :root {
   --forest: #263b32; --forest2: #354b40; --cream: #f5f1e8; --paper: #fbfaf6;
   --sand: #e7ddcd; --rust: #bd7958; --ink: #252923; --muted: #777b70;
