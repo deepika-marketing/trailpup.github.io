@@ -273,8 +273,8 @@ h1 em, h2 em {
   width: 128px;
   height: 128px;
   border-radius: 50%;
-  background: #c17c5b;
-  color: #fff9ef;
+  background: var(--sunshine);
+  color: var(--forest);
   display: grid;
   place-content: center;
   text-align: center;
