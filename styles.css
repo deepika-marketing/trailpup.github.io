@@ -27,14 +27,15 @@
 
 /* COLOUR AND FONT VARIABLES */
 :root {
-  --forest: #263b32;
-  --forest2: #354b40;
-  --cream: #f5f1e8;
-  --paper: #fbfaf6;
-  --sand: #e7ddcd;
-  --rust: #bd7958;
+  --forest: #373E2E;
+  --forest2: #4A543C;
+  --cream: #F5F0E4;
+  --paper: #FBF8F0;
+  --sand: #E9DFC9;
+  --rust: #C96C3D;
+  --sunshine: #FFB91F;
   --ink: #252923;
-  --muted: #777b70;
+  --muted: #777B70;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
@@ -72,7 +73,7 @@ a {
 }
 
 .announcement span {
-  color: #d7a77f;
+  color: var(--sunshine);
   padding: 0 10px;
 }
 
@@ -686,7 +687,7 @@ h1 em, h2 em {
 }
 
 .footer-social span {
-  color: #c58c6d;
+  color: var(--sunshine);
   font-size: 8px;
   letter-spacing: .15em;
 }
@@ -961,6 +962,12 @@ h1 em, h2 em {
 .footer-top > .wordmark img {
   width: 175px;
   height: 60px;
+}
+   /* Trailpup sunshine yellow accent */
+.hero-sticker 
+   {
+  background: var(--sunshine);
+  color: var(--forest);
 }
 }
 
