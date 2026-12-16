@@ -1,32 +1,8 @@
- .wordmark span { font-size: 9px; vertical-align: top; margin-left: 3px; }
-.site-header .brand {
-  display: flex;
-  align-items: center;
-  margin-right: auto;
-}
-.wordmark img {
-  display: block;
-  width: 145px;
-  height: 45px;
-  object-fit: contain;
-}
-
-.site-header .brand img {
-  display: block;
-  width: 145px;
-  height: 55px;
-  object-fit: contain;
-}
-.wordmark img {
-  display: block;
-  width: 160px;
-  height: 55px;
-  object-fit: contain;
-}
+.wordmark img,
 .footer-brand img {
   display: block;
-  width: 160px;
-  height: 55px;
+  width: 175px;
+  height: 60px;
   object-fit: contain;
 }
 :root {
@@ -186,7 +162,8 @@ h1 em, h2 em { color: var(--rust); font-weight: 500; }
   .signup-form button { background: var(--forest); color: white; padding: 14px; }
   .footer-top { grid-template-columns: 1fr 1fr; }
   .footer-top > div:first-child { grid-column: 1 / -1; }
- .site-header .brand img {
-  width: 115px;
-  height: 45px;
+.wordmark img,
+.footer-brand img {
+  width: 140px;
+  height: 48px;
 }
