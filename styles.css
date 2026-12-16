@@ -2,21 +2,26 @@
 /* =====================================
    TRAILPUP - MAIN STYLESHEET
    ===================================== */
-
-/* LOGO SIZE - HEADER AND FOOTER */
+/* HEADER LOGO */
 .site-header .brand {
   display: flex;
   align-items: center;
-  margin-right: auto;
   flex-shrink: 0;
+  margin-right: auto;
 }
 
-.site-header .brand img,
-.footer-top .wordmark img {
+.site-header .brand img {
   display: block;
   width: 175px;
   height: 60px;
-  max-width: 100%;
+  object-fit: contain;
+}
+
+/* FOOTER LOGO */
+.footer-top > .wordmark img {
+  display: block;
+  width: 175px;
+  height: 60px;
   object-fit: contain;
 }
 
@@ -952,5 +957,10 @@ h1 em, h2 em {
   .footer-top > div:first-child {
     grid-column: 1 / -1;
   }
+   .site-header .brand img,
+.footer-top > .wordmark img {
+  width: 175px;
+  height: 60px;
+}
 }
 
